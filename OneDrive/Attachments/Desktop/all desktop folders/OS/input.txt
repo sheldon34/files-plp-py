@@ -1,0 +1,5 @@
+ file read is r
+ file  write is w
+ file with bytes view is rd or wd
+  exception we use try- except then finally
+  except is for catching the error 
