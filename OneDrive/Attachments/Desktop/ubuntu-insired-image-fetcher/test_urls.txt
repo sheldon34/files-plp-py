@@ -1,0 +1,6 @@
+# Sample image URLs for testing the Ubuntu Image Fetcher
+# These are placeholder URLs - replace with actual image URLs for testing
+
+https://httpbin.org/image/jpeg
+https://httpbin.org/image/png
+https://httpbin.org/image/webp
